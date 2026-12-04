@@ -1,0 +1,233 @@
+.slai-builder {
+  --slai-ink: #17212b;
+  --slai-muted: #526170;
+  --slai-border: #d3dae1;
+  --slai-accent: #1e8e3e;
+  --slai-secondary: #145fc7;
+  --slai-label-font: inherit;
+  max-width: 780px;
+  margin-block: 24px;
+  margin-inline: auto;
+  padding-block: 22px;
+  padding-inline: 22px;
+  color: var(--slai-ink);
+  border: 1px solid var(--slai-border);
+  border-radius: 12px;
+  background: #fff;
+  font-family: var(--slai-label-font);
+  text-align: start;
+}
+
+.slai-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-block-end: 18px;
+}
+
+.slai-builder h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.slai-zone-badge {
+  display: inline-block;
+  padding-block: 4px;
+  padding-inline: 10px;
+  border-radius: 999px;
+  background: #eef3f8;
+  color: var(--slai-ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.slai-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-block-end: 16px;
+}
+
+.slai-text-lines {
+  display: grid;
+  gap: 12px;
+}
+
+.slai-field {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.slai-line-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.slai-line-meta,
+.slai-char-count {
+  color: var(--slai-muted);
+  font-weight: 400;
+  font-size: 0.82rem;
+}
+
+.slai-field input,
+.slai-field select {
+  width: 100%;
+  min-height: 40px;
+  padding-block: 8px;
+  padding-inline: 10px;
+  border: 1px solid var(--slai-border);
+  border-radius: 6px;
+  color: inherit;
+  background: #fff;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.slai-curved-note {
+  margin-block: 12px 0;
+  padding-block: 8px;
+  padding-inline: 12px;
+  border-inline-start: 3px solid var(--slai-secondary);
+  background: #f2f7fc;
+  font-size: 0.88rem;
+  color: var(--slai-ink);
+}
+
+.slai-preview-wrap {
+  margin-block-start: 18px;
+}
+
+.slai-preview-label {
+  margin-block: 0 8px;
+  font-weight: 600;
+}
+
+.slai-preview-stage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px;
+  border: 1px dashed var(--slai-border);
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.slai-preview {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  height: auto;
+}
+
+.slai-check-feedback {
+  margin-block: 10px 0;
+  font-size: 0.88rem;
+  min-height: 1.2em;
+}
+
+.slai-check-pass {
+  color: #166534;
+}
+
+.slai-check-warn {
+  padding-block: 8px;
+  padding-inline: 12px;
+  border-radius: 6px;
+  border-inline-start: 3px solid #b45309;
+  background: #fffbeb;
+  color: #92400e;
+  font-weight: 600;
+}
+
+.slai-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block-start: 16px;
+}
+
+.slai-confirm {
+  padding-block: 10px;
+  padding-inline: 18px;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  background: var(--slai-accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.slai-confirm:hover,
+.slai-confirm:focus-visible {
+  filter: brightness(0.92);
+}
+
+.slai-confirm:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.slai-download,
+.slai-advanced-toggle {
+  padding-block: 10px;
+  padding-inline: 15px;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  background: var(--slai-secondary);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.slai-advanced-toggle {
+  background: #475569;
+}
+
+.slai-status {
+  margin-block: 10px 0;
+  min-height: 1.3em;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.slai-status-ok {
+  color: #166534;
+}
+
+.slai-status-error {
+  color: #b91c1c;
+}
+
+.slai-note {
+  margin-block: 12px 0;
+  color: var(--slai-muted);
+  font-size: 0.86rem;
+}
+
+/* RTL adjustments while keeping SVG text natural to input script */
+.slai-builder[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+.slai-builder[dir="rtl"] input,
+.slai-builder[dir="rtl"] select {
+  text-align: right;
+}
+
+@media (max-width: 520px) {
+  .slai-builder {
+    padding: 14px;
+  }
+  .slai-actions {
+    flex-direction: column;
+  }
+}

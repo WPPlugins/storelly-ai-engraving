@@ -1,0 +1,791 @@
+# Copyright (C) 2026 Storelly
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Storelly AI Engraving 0.4.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/storelly-ai-engraving\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T03:09:59+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: storelly-ai-engraving\n"
+
+#. Plugin Name of the plugin
+#: storelly-ai-engraving.php
+#: includes/class-slai-admin.php:60
+msgid "Storelly AI Engraving"
+msgstr ""
+
+#. Description of the plugin
+#: storelly-ai-engraving.php
+msgid "Engraving preview, 4 product presets, AI setup assistant, multilingual/RTL support, and per-order SVG engraving files for WooCommerce with Printcart API integration."
+msgstr ""
+
+#. Author of the plugin
+#: storelly-ai-engraving.php
+msgid "Storelly"
+msgstr ""
+
+#: includes/class-slai-admin.php:45
+#: includes/class-slai-admin.php:627
+#: includes/class-slai-admin.php:645
+#: includes/class-slai-admin.php:666
+#: includes/class-slai-ai-setup.php:44
+#: includes/class-slai-ai-setup.php:59
+#: includes/class-slai-ai-setup.php:90
+#: includes/class-slai-cloud-connect.php:85
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-slai-admin.php:61
+#: includes/class-slai-woocommerce.php:350
+msgid "Storelly Engraving"
+msgstr ""
+
+#: includes/class-slai-admin.php:102
+msgid "Analyzing product and generating engraving suggestion…"
+msgstr ""
+
+#: includes/class-slai-admin.php:103
+msgid "Suggestion ready! Review the details below and click Apply to save — AI never auto-saves."
+msgstr ""
+
+#: includes/class-slai-admin.php:104
+msgid "Could not generate a suggestion. You can choose a preset manually below."
+msgstr ""
+
+#: includes/class-slai-admin.php:105
+msgid "Applying engraving configuration…"
+msgstr ""
+
+#: includes/class-slai-admin.php:106
+msgid "Engraving setup saved! Proceed to Step 4 to preview and run a test order."
+msgstr ""
+
+#: includes/class-slai-admin.php:107
+msgid "Could not apply configuration. Please try again."
+msgstr ""
+
+#: includes/class-slai-admin.php:108
+msgid "Shortcode copied!"
+msgstr ""
+
+#: includes/class-slai-admin.php:109
+msgid "Enter a valid hex color in #RRGGBB format (for example, #145fc7)."
+msgstr ""
+
+#: includes/class-slai-admin.php:110
+msgid "Connecting to Storelly Cloud…"
+msgstr ""
+
+#: includes/class-slai-admin.php:111
+msgid "Disconnecting from Storelly Cloud…"
+msgstr ""
+
+#: includes/class-slai-admin.php:112
+msgid "Could not complete Storelly Cloud action. Please try again."
+msgstr ""
+
+#: includes/class-slai-admin.php:113
+msgid "Network error while communicating with Storelly Cloud."
+msgstr ""
+
+#: includes/class-slai-admin.php:114
+msgid "Are you sure you want to disconnect from Storelly Cloud? Cloud features will be disabled, while all local engraving features remain active."
+msgstr ""
+
+#: includes/class-slai-admin.php:141
+msgid "Storelly AI Engraving is ready!"
+msgstr ""
+
+#: includes/class-slai-admin.php:142
+msgid "Run the 4-step AI Setup Assistant to choose one of the 4 engraving presets (wood board, tumbler, pendant, wood sign) and configure your first WooCommerce product."
+msgstr ""
+
+#: includes/class-slai-admin.php:146
+msgid "Launch AI Setup Assistant"
+msgstr ""
+
+#: includes/class-slai-admin.php:149
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-slai-admin.php:263
+msgid "Storefront & Experience Mode"
+msgstr ""
+
+#: includes/class-slai-admin.php:265
+msgid "Control engraving fields on product pages, experience mode, language/RTL, and theme styling without editing JSON."
+msgstr ""
+
+#: includes/class-slai-admin.php:272
+msgid "Personalisation fields on product pages"
+msgstr ""
+
+#: includes/class-slai-admin.php:280
+msgid "Default experience mode"
+msgstr ""
+
+#: includes/class-slai-admin.php:288
+msgid "Show Advanced editing link"
+msgstr ""
+
+#: includes/class-slai-admin.php:296
+msgid "Storefront language & RTL"
+msgstr ""
+
+#: includes/class-slai-admin.php:304
+msgid "Accent color (#RRGGBB)"
+msgstr ""
+
+#: includes/class-slai-admin.php:312
+msgid "Label font family"
+msgstr ""
+
+#: includes/class-slai-admin.php:321
+msgid "Printcart API Connection"
+msgstr ""
+
+#: includes/class-slai-admin.php:323
+msgid "Optionally enter your Printcart Store Unauth Token to also sync finalized SVG designs to Printcart Core API. Local per-order SVG engraving files always work even without a Printcart token."
+msgstr ""
+
+#: includes/class-slai-admin.php:330
+msgid "Store Unauth Token"
+msgstr ""
+
+#: includes/class-slai-admin.php:339
+msgid "AI Setup Assistant (Optional External AI)"
+msgstr ""
+
+#: includes/class-slai-admin.php:341
+msgid "The built-in Engraving Advisor runs locally with zero setup. When an AI provider is configured for this site through the WordPress AI Client (WordPress 7.0 or later), it is used automatically. As a fallback, you may connect your own OpenAI-compatible chat completions endpoint."
+msgstr ""
+
+#: includes/class-slai-admin.php:348
+msgid "External AI Endpoint URL"
+msgstr ""
+
+#: includes/class-slai-admin.php:356
+msgid "External AI API Key"
+msgstr ""
+
+#: includes/class-slai-admin.php:401
+msgid "Unsupported language selected. Reverted to previous valid language."
+msgstr ""
+
+#: includes/class-slai-admin.php:423
+msgid "Accent color must be a 6-digit hex code in #RRGGBB format."
+msgstr ""
+
+#: includes/class-slai-admin.php:475
+msgid "Label font family must be a comma-separated list of font names (letters, digits, spaces, hyphens, optional quotes), max 60 characters."
+msgstr ""
+
+#: includes/class-slai-admin.php:494
+msgid "Enable engraving personalization fields on WooCommerce product pages"
+msgstr ""
+
+#: includes/class-slai-admin.php:504
+msgid "Simple (Default)"
+msgstr ""
+
+#: includes/class-slai-admin.php:505
+msgid "Buyers type engraving text directly on the product page with live preview."
+msgstr ""
+
+#: includes/class-slai-admin.php:508
+#: includes/class-slai-admin.php:876
+msgid "Guided"
+msgstr ""
+
+#: includes/class-slai-admin.php:509
+msgid "Product page fields plus an optional Advanced editing link."
+msgstr ""
+
+#: includes/class-slai-admin.php:512
+#: includes/class-slai-admin.php:877
+msgid "Full"
+msgstr ""
+
+#: includes/class-slai-admin.php:513
+msgid "Show preset, material, lettering style, and engraving controls together."
+msgstr ""
+
+#: includes/class-slai-admin.php:535
+msgid "Display the \"Advanced editing\" control on Guided/Full product pages"
+msgstr ""
+
+#: includes/class-slai-admin.php:547
+msgid "Auto (detect from WordPress site locale)"
+msgstr ""
+
+#: includes/class-slai-admin.php:559
+msgid "Supports 8 languages (EN, FR, DE, ES, IT, PT, AR, HE). Arabic and Hebrew automatically enable RTL layout."
+msgstr ""
+
+#: includes/class-slai-admin.php:569
+msgid "Pick accent color"
+msgstr ""
+
+#: includes/class-slai-admin.php:572
+msgid "Enter a 6-digit hex color (#RRGGBB). Invalid codes are rejected."
+msgstr ""
+
+#: includes/class-slai-admin.php:580
+msgid "Inherit theme font (max 60 chars)"
+msgstr ""
+
+#: includes/class-slai-admin.php:597
+msgid "Find the Store Unauth Token under API & Keys in your Printcart Dashboard. This browser-safe token is designed for storefront use; do not enter a Secret or developer API key."
+msgstr ""
+
+#: includes/class-slai-admin.php:598
+msgid "Open Printcart Dashboard → Settings → API & Keys"
+msgstr ""
+
+#: includes/class-slai-admin.php:608
+msgid "Leave blank to use the built-in local Engraving Advisor."
+msgstr ""
+
+#: includes/class-slai-admin.php:694
+msgid "Welcome & AI Setup"
+msgstr ""
+
+#: includes/class-slai-admin.php:695
+msgid "Engraving Presets"
+msgstr ""
+
+#: includes/class-slai-admin.php:696
+msgid "Settings"
+msgstr ""
+
+#: includes/class-slai-admin.php:697
+msgid "Order Engraving Files"
+msgstr ""
+
+#: includes/class-slai-admin.php:698
+msgid "Storelly Cloud"
+msgstr ""
+
+#: includes/class-slai-admin.php:704
+msgid "Storelly Engraving sections"
+msgstr ""
+
+#: includes/class-slai-admin.php:758
+msgid "Step 1 — Connection & Store Readiness"
+msgstr ""
+
+#: includes/class-slai-admin.php:763
+msgid "WooCommerce is active — products, cart validation, and per-order SVG engraving files are ready."
+msgstr ""
+
+#: includes/class-slai-admin.php:764
+msgid "WooCommerce is not active — standalone shortcode and SVG preview still work; activate WooCommerce for order SVG files."
+msgstr ""
+
+#. translators: %s: active two-letter language code
+#: includes/class-slai-admin.php:770
+#, php-format
+msgid "Active storefront language: %s (8 languages + RTL supported)."
+msgstr ""
+
+#: includes/class-slai-admin.php:776
+msgid "Printcart Store Unauth Token is configured — finalized designs sync to Printcart and store order storage."
+msgstr ""
+
+#: includes/class-slai-admin.php:777
+msgid "Printcart Store Unauth Token is optional — local per-order SVG files work immediately, or connect Printcart in the Settings tab."
+msgstr ""
+
+#: includes/class-slai-admin.php:784
+msgid "Step 2 — Select a Product to Configure"
+msgstr ""
+
+#: includes/class-slai-admin.php:788
+msgid "WooCommerce product"
+msgstr ""
+
+#: includes/class-slai-admin.php:790
+msgid "— Or describe a product manually below —"
+msgstr ""
+
+#: includes/class-slai-admin.php:803
+msgid "Product title (optional if product selected)"
+msgstr ""
+
+#: includes/class-slai-admin.php:804
+msgid "e.g. Walnut Cutting Board, Insulated Stainless Tumbler, Gold Medallion Pendant, Oak Welcome Sign"
+msgstr ""
+
+#: includes/class-slai-admin.php:808
+msgid "Product description / notes"
+msgstr ""
+
+#: includes/class-slai-admin.php:809
+msgid "Optional dimensions, material, or engraving notes…"
+msgstr ""
+
+#: includes/class-slai-admin.php:813
+msgid "Suggestion language"
+msgstr ""
+
+#: includes/class-slai-admin.php:826
+msgid "Let AI suggest"
+msgstr ""
+
+#: includes/class-slai-admin.php:835
+msgid "Step 3 — Review Suggestion & Apply (AI Never Auto-Saves)"
+msgstr ""
+
+#: includes/class-slai-admin.php:840
+#: includes/class-slai-woocommerce.php:428
+msgid "Engraving preset"
+msgstr ""
+
+#: includes/class-slai-admin.php:851
+msgid "Material"
+msgstr ""
+
+#: includes/class-slai-admin.php:862
+msgid "Engraving font"
+msgstr ""
+
+#: includes/class-slai-admin.php:873
+#: includes/class-slai-woocommerce.php:455
+msgid "Experience mode"
+msgstr ""
+
+#: includes/class-slai-admin.php:875
+msgid "Simple (recommended)"
+msgstr ""
+
+#: includes/class-slai-admin.php:882
+msgid "Zone width (mm)"
+msgstr ""
+
+#: includes/class-slai-admin.php:887
+msgid "Zone height (mm)"
+msgstr ""
+
+#: includes/class-slai-admin.php:892
+#: includes/class-slai-woocommerce.php:496
+msgid "Safe margin (mm)"
+msgstr ""
+
+#: includes/class-slai-admin.php:897
+#: includes/class-slai-woocommerce.php:510
+msgid "Printcart Product ID (optional)"
+msgstr ""
+
+#: includes/class-slai-admin.php:898
+msgid "Optional Printcart ID"
+msgstr ""
+
+#: includes/class-slai-admin.php:904
+msgid "Apply suggestion"
+msgstr ""
+
+#: includes/class-slai-admin.php:910
+msgid "Step 4 — Test & Verify Engraving SVG"
+msgstr ""
+
+#: includes/class-slai-admin.php:911
+msgid "After clicking Apply, open the product page, enter engraving text, confirm the design, place a test order, and download the order SVG from Order Engraving Files."
+msgstr ""
+
+#: includes/class-slai-admin.php:914
+msgid "Shortcode:"
+msgstr ""
+
+#: includes/class-slai-admin.php:919
+msgid "Open product page to test"
+msgstr ""
+
+#: includes/class-slai-admin.php:922
+msgid "View Order Engraving Files"
+msgstr ""
+
+#: includes/class-slai-admin.php:937
+msgid "Preset JSON imported successfully."
+msgstr ""
+
+#: includes/class-slai-admin.php:939
+msgid "Preset JSON could not be imported. Check JSON syntax and schema."
+msgstr ""
+
+#: includes/class-slai-admin.php:941
+msgid "Presets reset to factory defaults."
+msgstr ""
+
+#: includes/class-slai-admin.php:975
+msgid "Preset ID"
+msgstr ""
+
+#: includes/class-slai-admin.php:977
+msgid "Engraving zone"
+msgstr ""
+
+#: includes/class-slai-admin.php:979
+#: includes/class-slai-woocommerce.php:437
+msgid "Default material"
+msgstr ""
+
+#: includes/class-slai-admin.php:981
+msgid "Text lines"
+msgstr ""
+
+#: includes/class-slai-admin.php:983
+msgid "Min text height"
+msgstr ""
+
+#: includes/class-slai-admin.php:985
+msgid "Default font"
+msgstr ""
+
+#: includes/class-slai-admin.php:996
+msgid "Export / Import Presets JSON"
+msgstr ""
+
+#: includes/class-slai-admin.php:997
+msgid "Export your 4 engraving presets as versioned JSON or import a customized preset bundle without needing AI."
+msgstr ""
+
+#: includes/class-slai-admin.php:1000
+msgid "Export Presets JSON"
+msgstr ""
+
+#: includes/class-slai-admin.php:1003
+msgid "Reset to Factory Defaults"
+msgstr ""
+
+#: includes/class-slai-admin.php:1009
+msgid "Paste preset JSON to import:"
+msgstr ""
+
+#: includes/class-slai-admin.php:1010
+msgid "{\"schema_version\":\"1.0\",\"presets\":{...}}"
+msgstr ""
+
+#: includes/class-slai-admin.php:1011
+msgid "Import Presets JSON"
+msgstr ""
+
+#: includes/class-slai-admin.php:1037
+msgid "Activate WooCommerce to manage and download per-order SVG engraving files."
+msgstr ""
+
+#: includes/class-slai-admin.php:1053
+#: includes/class-slai-woocommerce.php:860
+#: includes/class-slai-woocommerce.php:1098
+#: includes/class-slai-woocommerce.php:1109
+msgid "Engraving Design ID"
+msgstr ""
+
+#: includes/class-slai-admin.php:1066
+msgid "Order Engraving Files (SVG)"
+msgstr ""
+
+#: includes/class-slai-admin.php:1067
+msgid "Each confirmed WooCommerce order line item exports an exact millimeter-scaled SVG engraving file named {order}-{line}-{sku}.svg."
+msgstr ""
+
+#: includes/class-slai-admin.php:1070
+msgid "No WooCommerce orders with engraving files found yet. Place a test order on an enabled product to see its SVG here."
+msgstr ""
+
+#: includes/class-slai-admin.php:1075
+msgid "Order"
+msgstr ""
+
+#: includes/class-slai-admin.php:1076
+msgid "Product / SKU"
+msgstr ""
+
+#: includes/class-slai-admin.php:1077
+msgid "Preset & Zone (mm)"
+msgstr ""
+
+#: includes/class-slai-admin.php:1078
+#: includes/class-slai-admin.php:1093
+#: includes/class-slai-woocommerce.php:787
+#: includes/class-slai-woocommerce.php:852
+msgid "Engraving Text"
+msgstr ""
+
+#: includes/class-slai-admin.php:1079
+#: includes/class-slai-admin.php:1148
+msgid "Status"
+msgstr ""
+
+#: includes/class-slai-admin.php:1080
+msgid "Engraving File"
+msgstr ""
+
+#: includes/class-slai-admin.php:1091
+#: includes/class-slai-woocommerce.php:766
+#: includes/class-slai-woocommerce.php:829
+msgid "Engraving Preset"
+msgstr ""
+
+#: includes/class-slai-admin.php:1092
+#: includes/class-slai-woocommerce.php:780
+#: includes/class-slai-woocommerce.php:839
+msgid "Engraving Zone"
+msgstr ""
+
+#: includes/class-slai-admin.php:1094
+#: includes/class-slai-woocommerce.php:864
+#: includes/class-slai-woocommerce.php:1099
+msgid "Engraving SVG URL"
+msgstr ""
+
+#: includes/class-slai-admin.php:1114
+msgid "Disabled (cancelled)"
+msgstr ""
+
+#: includes/class-slai-admin.php:1117
+msgid "Download SVG"
+msgstr ""
+
+#: includes/class-slai-admin.php:1122
+#: includes/class-slai-woocommerce.php:1124
+msgid "Printcart SVG"
+msgstr ""
+
+#: includes/class-slai-admin.php:1142
+msgid "Storelly Cloud Connection"
+msgstr ""
+
+#: includes/class-slai-admin.php:1144
+msgid "Connecting is optional. Every feature of this plugin works without a Storelly Cloud account. Connecting creates a Storelly store account and fills in your Printcart Store Unauth Token automatically."
+msgstr ""
+
+#: includes/class-slai-admin.php:1151
+msgid "Connected"
+msgstr ""
+
+#. translators: %s: store uuid prefix
+#: includes/class-slai-admin.php:1155
+#, php-format
+msgid "Connected to Storelly Cloud. (Store UUID: %s)"
+msgstr ""
+
+#: includes/class-slai-admin.php:1160
+msgid "Disconnect Store"
+msgstr ""
+
+#: includes/class-slai-admin.php:1165
+msgid "Not connected"
+msgstr ""
+
+#: includes/class-slai-admin.php:1166
+msgid "No data is sent until you click the button below."
+msgstr ""
+
+#: includes/class-slai-admin.php:1169
+msgid "Connect to Storelly Cloud"
+msgstr ""
+
+#. translators: 1: opening Terms link, 2: closing link, 3: opening Privacy link, 4: closing link
+#: includes/class-slai-admin.php:1177
+#, php-format
+msgid "By clicking Connect, your site URL, store name, admin email, name, store base address, timezone, and store UUID are sent to Storelly Cloud (app.storelly.com) to create your store account. See the %1$sTerms of Service%2$s and %3$sPrivacy Policy%4$s."
+msgstr ""
+
+#: includes/class-slai-ai-setup.php:71
+msgid "Select a product or enter a product title so AI can suggest an engraving setup."
+msgstr ""
+
+#: includes/class-slai-ai-setup.php:657
+msgid "Selected WooCommerce product was not found."
+msgstr ""
+
+#: includes/class-slai-cloud-connect.php:104
+msgid "Successfully connected to Storelly Cloud!"
+msgstr ""
+
+#: includes/class-slai-cloud-connect.php:118
+msgid "Disconnected from Storelly Cloud."
+msgstr ""
+
+#: includes/class-slai-cloud-connect.php:176
+msgid "Storelly Cloud registration failed."
+msgstr ""
+
+#: includes/class-slai-http.php:56
+msgid "Invalid response format received from server."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-slai-http.php:66
+#, php-format
+msgid "HTTP Error %d"
+msgstr ""
+
+#: includes/class-slai-presets.php:438
+msgid "Invalid preset JSON format. Provide a valid exported Storelly preset JSON file."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:125
+msgid "Could not create engraving storage directory."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:167
+msgid "WordPress filesystem is unavailable."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:298
+msgid "Could not save the engraving SVG file to storage."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:398
+msgid "Single-line"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:398
+msgid "Outline"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:410
+msgid "Enable engraving fields"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:411
+msgid "Display the live engraving customizer on this product page."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:419
+msgid "Require confirmed design"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:420
+msgid "Require the buyer to confirm their engraving before adding to cart."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:446
+msgid "Default engraving font"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:457
+msgid "Simple (product page fields only)"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:458
+msgid "Guided (fields + Advanced editing link)"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:459
+msgid "Full (show all customization controls)"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:468
+msgid "Engraving zone width (mm)"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:482
+msgid "Engraving zone height (mm)"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:511
+msgid "Optional matching Printcart Product ID for syncing designs to Printcart Core API."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:773
+#: includes/class-slai-woocommerce.php:834
+msgid "Engraving Material"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:794
+msgid "Engraving Design"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:801
+msgid "Engraving SVG"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:802
+msgid "View artwork"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:846
+msgid "Engraving Font"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:919
+msgid "No engraving data found for this order line item."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:947
+msgid "Could not write order SVG engraving file."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:982
+#: includes/class-slai-woocommerce.php:994
+msgid "You do not have permission to download order engraving files."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:983
+#: includes/class-slai-woocommerce.php:995
+msgid "Access Denied"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1006
+msgid "Invalid or expired download link."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1007
+msgid "Forbidden"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1017
+msgid "Download Unavailable"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1041
+msgid "WooCommerce is not active."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1046
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1053
+msgid "Engraving files cannot be downloaded for cancelled orders."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1060
+msgid "Order line item not found."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1071
+msgid "Unable to read engraving file storage."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1076
+msgid "Engraving SVG file could not be read."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1113
+msgid "Engraving Check"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1113
+msgid "Text height below preset minimum — review before engraving."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1118
+msgid "Download engraving file (SVG)"
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1120
+msgid "Engraving file export disabled for cancelled orders."
+msgstr ""
+
+#: includes/class-slai-woocommerce.php:1124
+msgid "View Printcart SVG"
+msgstr ""
